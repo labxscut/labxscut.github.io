@@ -1,3 +1,0 @@
-{
-  "path": "../../../integration_examples/mosaic/Human_lymph.ipynb"
-}
