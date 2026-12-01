@@ -1,3 +1,0 @@
-{
-  "path": "../../../integration_examples/vertical/Brain.ipynb"
-}
