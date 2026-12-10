@@ -28,7 +28,7 @@ from datetime import datetime
 from pathlib import Path
 
 SITE_ROOT = Path(__file__).resolve().parents[1]
-STATE_ROOT = SITE_ROOT.parent / "logs"
+STATE_ROOT = SITE_ROOT.parent / "_logs"
 DEFAULT_LOG = STATE_ROOT / "auto_retry_sync.log"
 DEFAULT_LOCK = STATE_ROOT / "auto_retry_sync.lock"
 TOOLS = ("sxLaep", "sxSNF", "deeplb", "sxSIGMA")
