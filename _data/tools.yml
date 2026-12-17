@@ -81,8 +81,8 @@
   repo: https://github.com/labxscut/sxSIGMA
   docs: https://labxscut.github.io/tools/sxsigma/
   docs_repo: labxscut/sxSIGMA
-  docs_ref: ff0271f5e9dcf3946359a3d8900dc3508bf045c0
-  docs_ref_date: '20261104143612'
+  docs_ref: 52089b140e4bc31207bdabfb66b31a7e26ce6a9a
+  docs_ref_date: '20261210165220'
   docs_release_ref: ff0271f5e9dcf3946359a3d8900dc3508bf045c0
   docs_release_ref_date: '20261104143612'
   docs_path: docs/site
